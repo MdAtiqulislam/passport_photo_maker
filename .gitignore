@@ -46,3 +46,5 @@ app.*.map.json
 
 # Embedded upstream repository with no checked-out files
 /tools/old_photo_restoration/Bringing-Old-Photos-Back-to-Life/
+config.bat
+node_modules

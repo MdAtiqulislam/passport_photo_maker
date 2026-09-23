@@ -46,3 +46,4 @@ flutter {
 dependencies {
     implementation("com.microsoft.onnxruntime:onnxruntime-android:1.16.3")
 }
+

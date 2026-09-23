@@ -4,6 +4,8 @@ import onnx
 import onnxruntime
 import numpy as np
 
+import utils.transport
+import utils.session
 # A minimal lightweight U-Net style model to act as a placeholder
 # for a mobile-friendly inpainting/restoration network.
 class LightweightRestorationNet(nn.Module):
